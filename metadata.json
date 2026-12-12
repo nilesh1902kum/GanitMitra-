@@ -1,0 +1,6 @@
+{
+  "name": "GanitMitra: End the Fear of Maths",
+  "description": "Learn mathematics without fear in Hindi, English, and Hinglish — AI Tutor with photo OCR & voice, Class 1–12 NCERT syllabus, JEE/NEET/Olympiad practice, visual labs, and progress tracking.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
